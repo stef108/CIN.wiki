@@ -52,3 +52,8 @@ docker build -t devops-app .
 
 # 3. Run container
 docker run -p 8080:8080 -e APP_VERSION="v1.0-Local" devops-app
+
+## new changes in v2.0.0
+issue #10, 11 .
+
+{new information}
